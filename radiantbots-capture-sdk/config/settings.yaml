@@ -1,0 +1,12 @@
+output_dir: ./output/datasets
+temp_dir: ./output/temp
+default_fps: 30
+target_resolution: [224, 224]
+quality_threshold_warn: 0.6
+quality_threshold_reject: 0.4
+task_names:
+  - cable_reconnect
+  - sensor_replacement
+  - wheel_removal
+  - panel_inspection
+  - generic
